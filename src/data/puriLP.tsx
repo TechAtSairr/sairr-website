@@ -118,19 +118,6 @@ export function departureToExperienceDateFields(range: DepartureDateRange): {
 
 export const puriDepartures: Departure[] = [
   {
-    id: "dec-2026-2",
-    dates: {
-      start: { day: "17", month: "Dec", year: "26" },
-      end: { day: "20", month: "Dec", year: "26" },
-    },
-    price: 55000,
-    seatsAvailable: "12–20 travellers",
-    status: "live",
-    origin: "Delhi/NCR",
-    duration: "3N/4D",
-    note: "BOOK EARLY",
-  },
-  {
     id: "jan-2027",
     dates: {
       start: { day: "7", month: "Jan", year: "27" },
@@ -194,6 +181,19 @@ export const puriDepartures: Departure[] = [
     origin: "Delhi/NCR",
     duration: "3N/4D",
     note: "BEST WEATHER",
+  },
+  {
+    id: "mar-2027-2",
+    dates: {
+      start: { day: "11", month: "Mar", year: "27" },
+      end: { day: "14", month: "Mar", year: "27" },
+    },
+    price: 55000,
+    seatsAvailable: "12–20 travellers",
+    status: "live",
+    origin: "Delhi/NCR",
+    duration: "3N/4D",
+    note: "BEST WEATHER",
   }
 ];
 
@@ -221,16 +221,16 @@ export const PURI_PRICING_TIERS: PricingTier[] = [
     id: "without-flight",
     title: "Without Flights",
     subtitle: "Bhubaneswar airport pickup to drop-off",
-    price: 35000,
-    priceLabel: "₹35,000",
+    price: 30000,
+    priceLabel: "₹30,000",
     note: "• Bhubaneswar airport pickup to drop-off",
   },
   {
     id: "with-flight",
     title: "With Flights",
     subtitle: "Door-to-door. Fares based on Delhi/NCR",
-    price: 57500,
-    priceLabel: "₹57,500",
+    price: 55000,
+    priceLabel: "₹55,000",
     note: "• Door-to-door. Fares based on Delhi/NCR",
   },
 ];
