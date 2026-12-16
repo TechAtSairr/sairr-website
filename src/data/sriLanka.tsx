@@ -18,22 +18,22 @@ import {
 } from "@/data/puri";
 
 // Moment Images (placeholder local assets — replace with Sri Lanka assets when exported)
-import moments1 from "@/public/destinations/moment-1.webp";
-import moments2 from "@/public/destinations/puri-moments-2.webp";
-import moments3 from "@/public/destinations/puri-moments-3.webp";
-import moments4 from "@/public/destinations/moment-4.webp";
-import moments5 from "@/public/destinations/puri-moments-5.webp";
-import moments6 from "@/public/destinations/moment-6.webp";
+import moments1 from "@/public/sri-lanka/moments-1.webp";
+import moments2 from "@/public/sri-lanka/moments-2.webp";
+import moments3 from "@/public/sri-lanka/moments-3.webp";
+import moments4 from "@/public/sri-lanka/moments-4.webp";
+import moments5 from "@/public/sri-lanka/moments-5.webp";
+import moments6 from "@/public/sri-lanka/moments-6.webp";
 
 // Itinerary Images (placeholder local assets — replace with Sri Lanka assets when exported)
-import itinerary1Big from "@/public/experience/itinerary-1-big.webp";
-import itinerary1Small from "@/public/experience/itinerary-1-small.webp";
-import itinerary2Big from "@/public/experience/itinerary-2-big.webp";
-import itinerary2Small from "@/public/experience/itinerary-2-small.webp";
-import itinerary3Big from "@/public/experience/itinerary-3-big.webp";
-import itinerary3Small from "@/public/experience/itinerary-3-big.webp";
-import itinerary4Big from "@/public/experience/itinerary-4-big2.webp";
-import itinerary4Small from "@/public/experience/itinerary-4-big2.webp";
+import itinerary1Big from "@/public/sri-lanka/itinerary-1.webp";
+import itinerary1Small from "@/public/sri-lanka/itinerary-1.webp";
+import itinerary2Big from "@/public/sri-lanka/itinerary-2.webp";
+import itinerary2Small from "@/public/sri-lanka/itinerary-2.webp";
+import itinerary3Big from "@/public/sri-lanka/itinerary-3.webp";
+import itinerary3Small from "@/public/sri-lanka/itinerary-3.webp";
+import itinerary4Big from "@/public/sri-lanka/itinerary-4.webp";
+import itinerary4Small from "@/public/sri-lanka/itinerary-4.webp";
 
 // Service & Included Icons
 import carIcon from "@/public/destinations/car.svg";
@@ -58,7 +58,7 @@ export const sriLankaDepartures: Departure[] = [
       start: { day: "08", month: "Oct", year: "26" },
       end: { day: "11", month: "Nov", year: "26" },
     },
-    price: 35000,
+    price: 30000,
     seatsAvailable: "10–15 travellers",
     status: "live",
     origin: "Delhi/NCR",
@@ -71,7 +71,7 @@ export const sriLankaDepartures: Departure[] = [
       start: { day: "08", month: "Oct", year: "26" },
       end: { day: "11", month: "Nov", year: "26" },
     },
-    price: 35000,
+    price: 30000,
     seatsAvailable: "10–15 travellers",
     status: "live",
     origin: "Delhi/NCR",
@@ -84,7 +84,7 @@ export const sriLankaDepartures: Departure[] = [
       start: { day: "08", month: "Oct", year: "26" },
       end: { day: "11", month: "Nov", year: "26" },
     },
-    price: 35000,
+    price: 30000,
     seatsAvailable: "10–15 travellers",
     status: "live",
     origin: "Delhi/NCR",
@@ -97,7 +97,7 @@ export const sriLankaDepartures: Departure[] = [
       start: { day: "08", month: "Oct", year: "26" },
       end: { day: "11", month: "Nov", year: "26" },
     },
-    price: 35000,
+    price: 30000,
     seatsAvailable: "10–15 travellers",
     status: "live",
     origin: "Delhi/NCR",
@@ -110,7 +110,7 @@ export const sriLankaDepartures: Departure[] = [
       start: { day: "08", month: "Oct", year: "26" },
       end: { day: "11", month: "Nov", year: "26" },
     },
-    price: 35000,
+    price: 30000,
     seatsAvailable: "10–15 travellers",
     status: "live",
     origin: "Delhi/NCR",
@@ -123,7 +123,7 @@ export const sriLankaDepartures: Departure[] = [
       start: { day: "08", month: "Oct", year: "26" },
       end: { day: "11", month: "Nov", year: "26" },
     },
-    price: 35000,
+    price: 30000,
     seatsAvailable: "10–15 travellers",
     status: "live",
     origin: "Delhi/NCR",
@@ -149,16 +149,16 @@ export const SRI_LANKA_PRICING_TIERS: PricingTier[] = [
     id: "without-flight",
     title: "Without Flights",
     subtitle: "Colombo airport pickup to drop-off",
-    price: 35000,
-    priceLabel: "₹35,000",
+    price: 30000,
+    priceLabel: "₹30,000",
     note: "• Colombo airport pickup to drop-off",
   },
   {
     id: "with-flight",
     title: "With Flights",
     subtitle: "Door-to-door. Fares based on Delhi/NCR",
-    price: 57500,
-    priceLabel: "₹57,500",
+    price: 50000,
+    priceLabel: "₹50,000",
     note: "• Door-to-door. Fares based on Delhi/NCR",
   },
 ];
@@ -189,19 +189,19 @@ export const sriLankaHeroSectionData: ExperienceHeroSectionData = {
   // Placeholder local images — replace with Sri Lanka hero images when exported
   images: [
     {
-      src: "/destinations/puriBanner-1-1.webp",
+      src: "/sri-lanka/banner-1.webp",
       alt: "Sri Lanka beach coastline",
     },
     {
-      src: "/destinations/puriBanner-2-2.webp",
+      src: "/sri-lanka/banner-2.webp",
       alt: "Galle Lighthouse at sunset",
     },
     {
-      src: "/destinations/puriBanner-3-1.webp",
+      src: "/sri-lanka/banner-3.webp",
       alt: "Elephants at Pinnawala Elephant Orphanage",
     },
     {
-      src: "/destinations/puriBanner-4-1.webp",
+      src: "/sri-lanka/banner-4.webp",
       alt: "Madu Ganga river safari boat",
     },
   ],
