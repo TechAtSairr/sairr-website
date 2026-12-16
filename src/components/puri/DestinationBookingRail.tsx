@@ -16,7 +16,7 @@ const PILL_BOOK_EARLY = "bg-[#FFF1D2]";
 const PILL_BEST_WEATHER = "bg-[#E1F6F8]";
 
 function notePillClass(note: string) {
-  return note.trim().toUpperCase() === "BEST WEATHER"
+  return note.trim().toUpperCase() === "GOOD WEATHER"
     ? PILL_BEST_WEATHER
     : PILL_BOOK_EARLY;
 }
