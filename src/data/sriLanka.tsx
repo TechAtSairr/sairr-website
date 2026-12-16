@@ -106,7 +106,7 @@ export const sriLankaDepartures: Departure[] = [
     status: "live",
     origin: "Delhi/NCR",
     duration: "5N/6D",
-    note: "BEST WEATHER",
+    note: "GOOD WEATHER",
   },
   {
     id: "sl-slot-5",
@@ -119,7 +119,7 @@ export const sriLankaDepartures: Departure[] = [
     status: "live",
     origin: "Delhi/NCR",
     duration: "5N/6D",
-    note: "BEST WEATHER",
+    note: "GOOD WEATHER",
   },
   {
     id: "sl-slot-6",
@@ -132,7 +132,7 @@ export const sriLankaDepartures: Departure[] = [
     status: "live",
     origin: "Delhi/NCR",
     duration: "5N/6D",
-    note: "BEST WEATHER",
+    note: "GOOD WEATHER",
   },
 ];
 
