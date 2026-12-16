@@ -167,7 +167,7 @@ export const puriDepartures: Departure[] = [
     status: "live",
     origin: "Delhi/NCR",
     duration: "3N/4D",
-    note: "BEST WEATHER",
+    note: "GOOD WEATHER",
   },
   {
     id: "feb-2027-2",
@@ -180,7 +180,7 @@ export const puriDepartures: Departure[] = [
     status: "live",
     origin: "Delhi/NCR",
     duration: "3N/4D",
-    note: "BEST WEATHER",
+    note: "GOOD WEATHER",
   },
   {
     id: "mar-2027-1",
@@ -193,7 +193,7 @@ export const puriDepartures: Departure[] = [
     status: "live",
     origin: "Delhi/NCR",
     duration: "3N/4D",
-    note: "BEST WEATHER",
+    note: "GOOD WEATHER",
   }
 ];
 
