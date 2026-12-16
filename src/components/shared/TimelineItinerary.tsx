@@ -25,11 +25,13 @@ export type ItineraryDayItem = {
   day: number | string;
   location: string;
   desc: string;
-  para1?: string;
-  para2?: string;
-  summary?: string;
+  para1?: ReactNode;
+  para2?: ReactNode;
+  para3?: ReactNode;
+  summary?: ReactNode;
   activities1?: readonly { loc: string; desc: string }[];
   activities2?: readonly { loc: string; desc: string }[];
+  activities3?: readonly { loc: string; desc: string }[];
   details?: string[];
   /** Large image shown when expanded. */
   image: StaticImageData | string;
@@ -225,7 +227,7 @@ export function TimelineItinerary({
 
                         <div className="w-full">
                           {item.para1 && (
-                            <p className="mb-4 text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.para1}</p>
+                            <p className="mb-4 whitespace-pre-line text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.para1}</p>
                           )}
 
                           {item.activities1 && item.activities1.length > 0 && (
@@ -249,7 +251,7 @@ export function TimelineItinerary({
                           )}
 
                           {item.para2 && (
-                            <p className="mb-4 text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.para2}</p>
+                            <p className="mb-4 whitespace-pre-line text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.para2}</p>
                           )}
 
                           {item.activities2 && item.activities2.length > 0 && (
@@ -272,8 +274,32 @@ export function TimelineItinerary({
                             </ul>
                           )}
 
+                          {item.para3 && (
+                            <p className="mb-4 whitespace-pre-line text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.para3}</p>
+                          )}
+
+                          {item.activities3 && item.activities3.length > 0 && (
+                            <ul className="mb-4 space-y-2 text-xs leading-relaxed sm:text-sm ml-2">
+                              {item.activities3.map((activity, index) => (
+                                <li key={index} className="flex gap-3">
+                                  <span
+                                    className="mt-2.5 size-1.5 shrink-0 rounded-full"
+                                    style={{ backgroundColor: "#0E5E6F" }}
+                                    aria-hidden
+                                  />
+                                  <div>
+                                    {activity.loc && (
+                                      <span className="font-semibold" style={{ color: "#0E5E6F" }}>{activity.loc}: </span>
+                                    )}
+                                    <span style={{ color: "#5D5D5D" }}>{activity.desc}</span>
+                                  </div>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+
                           {item.summary && (
-                            <p className="text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.summary}</p>
+                            <p className="whitespace-pre-line text-xs leading-relaxed sm:text-sm" style={{ color: "#5D5D5D" }}>{item.summary}</p>
                           )}
 
                           {item.details && item.details.length > 0 && (

@@ -34,6 +34,10 @@ import itinerary3Big from "@/public/sri-lanka/itinerary-3.webp";
 import itinerary3Small from "@/public/sri-lanka/itinerary-3.webp";
 import itinerary4Big from "@/public/sri-lanka/itinerary-4.webp";
 import itinerary4Small from "@/public/sri-lanka/itinerary-4.webp";
+import itinerary5Big from "@/public/sri-lanka/itinerary-5.webp";
+import itinerary5Small from "@/public/sri-lanka/itinerary-5.webp";
+import itinerary6Big from "@/public/sri-lanka/itinerary-6.webp";
+import itinerary6Small from "@/public/sri-lanka/itinerary-6.webp";
 
 // Service & Included Icons
 import carIcon from "@/public/destinations/car.svg";
@@ -372,8 +376,17 @@ export const sriLankaDays = [
     day: 3,
     place: "Through Waterfalls, Tea Estates & the Ramayana Trail",
     desc: "",
-    para1:
-      "Leave Kandy behind and head towards Nuwara Eliya, a hill-station situated at roughly 6,000 feet, surrounded by tea estates. (2.5–3 hrs)\nAlong the way:",
+    para1: (
+      <>
+        Leave Kandy behind and head towards Nuwara Eliya, a hill-station
+        situated at roughly 6,000 feet, surrounded by tea estates.{" "}
+        <strong>
+          <em>(2.5–3 hrs)</em>
+        </strong>
+        {"\n\n"}
+        <strong>Along the way:</strong>
+      </>
+    ),
     activities1: [
       {
         loc: "Ramboda Waterfall (30–45 min)",
@@ -386,6 +399,10 @@ export const sriLankaDays = [
         loc: "Bluefield Tea Factory (45–60 min)",
         desc: "An old Ceylon tea estate. Roam around the plantation and enjoy tea-tastings.",
       },
+    ],
+    para3:
+      "Arrive at the hotel, check-in and take a short rest before heading out to the next location.",
+    activities3: [
       {
         loc: "Seetha Amman Kovil (45–60 min)",
         desc: "This temple is linked to Ashoka Vatika, where Lord Hanuman gave Sita Maa Lord Rama's ring. The footprint supposed to be where Lord Hanuman landed is nearby.",
@@ -423,6 +440,10 @@ export const sriLankaDays = [
         loc: "Victor Hasselblad Sea Turtle Conservation and Research Center (45–60 min)",
         desc: "A sea turtle hatchery, rehabilitation facility, and research project in Kosgoda.",
       },
+    ],
+    para3:
+      "Leave for a drive to Galle, a famous city in Sri Lanka and another popular beach destination.",
+    activities3: [
       {
         loc: "Galle Fort/Lighthouse (2.5–3 hrs)",
         desc: "A fusion of Portuguese, Dutch, British and Sri Lankan cultures, Galle is a historic trading port on the Indian Ocean.",
@@ -455,8 +476,8 @@ const itineraryImagesByDay: Record<
   2: { image: itinerary2Big, smallImage: itinerary2Small },
   3: { image: itinerary3Big, smallImage: itinerary3Small },
   4: { image: itinerary4Big, smallImage: itinerary4Small },
-  5: { image: itinerary2Big, smallImage: itinerary2Small },
-  6: { image: itinerary4Big, smallImage: itinerary4Small },
+  5: { image: itinerary5Big, smallImage: itinerary5Small },
+  6: { image: itinerary6Big, smallImage: itinerary6Small },
 };
 
 const serviceIcons = {
@@ -538,9 +559,11 @@ export const sriLankaItineraryData: ItineraryDayItem[] = sriLankaDays.map((day) 
     desc: day.desc,
     para1: day.para1,
     para2: day.para2,
+    para3: "para3" in day ? day.para3 : undefined,
     summary: day.summary,
     activities1: day.activities1,
     activities2: day.activities2,
+    activities3: "activities3" in day ? day.activities3 : undefined,
     image: media.image,
     smallImage: media.smallImage,
     included: includedRows.map(([iconKey, title, details]) => ({
