@@ -9,6 +9,7 @@ import type { GalleryImage } from "@/data/gallery";
 import type { PuriMomentCard } from "@/data/puri";
 import type { IncludedExcludedItem } from "@/components/puri/PuriIncluded";
 import { puriPage } from "@/data/puri";
+import { sriLankaPage } from "@/data/sriLanka";
 
 export type PricingTier = {
   id: "with-flight" | "without-flight";
@@ -52,7 +53,7 @@ export type DestinationPageContent = {
   cta: ExperienceCtaSectionData;
 };
 
-const destinationPages: DestinationPageContent[] = [puriPage];
+const destinationPages: DestinationPageContent[] = [puriPage, sriLankaPage];
 
 export function getDestinationPage(slug: string) {
   return destinationPages.find((page) => page.slug === slug);

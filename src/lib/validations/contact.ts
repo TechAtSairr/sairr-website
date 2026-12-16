@@ -6,6 +6,7 @@ export const DESTINATION_SOMEWHERE_ELSE = "Somewhere else";
 
 export const destinationCatalog = [
   { value: "Puri & Bhubaneswar", status: "live" },
+  { value: "Sri Lanka", status: "live" },
   { value: "Rameshwaram", status: "coming-soon" },
   { value: "Andaman & Nicobar", status: "coming-soon" },
   { value: "Bali", status: "coming-soon" },
