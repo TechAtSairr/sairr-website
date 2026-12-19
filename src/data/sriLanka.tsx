@@ -57,10 +57,10 @@ import sriLankaDateBgImg from "@/public/experience/puriDatedBg.webp";
 
 export const sriLankaDepartures: Departure[] = [
   {
-    id: "sl-slot-1",
+    id: "sl-jan-2027-1",
     dates: {
-      start: { day: "08", month: "Oct", year: "26" },
-      end: { day: "11", month: "Nov", year: "26" },
+      start: { day: "7", month: "Jan", year: "27" },
+      end: { day: "10", month: "Jan", year: "27" },
     },
     price: 30000,
     seatsAvailable: "10–15 travellers",
@@ -70,10 +70,10 @@ export const sriLankaDepartures: Departure[] = [
     note: "BOOK EARLY",
   },
   {
-    id: "sl-slot-2",
+    id: "sl-jan-2027-2",
     dates: {
-      start: { day: "08", month: "Oct", year: "26" },
-      end: { day: "11", month: "Nov", year: "26" },
+      start: { day: "21", month: "Jan", year: "27" },
+      end: { day: "24", month: "Jan", year: "27" },
     },
     price: 30000,
     seatsAvailable: "10–15 travellers",
@@ -83,10 +83,10 @@ export const sriLankaDepartures: Departure[] = [
     note: "BOOK EARLY",
   },
   {
-    id: "sl-slot-3",
+    id: "sl-feb-2027-1",
     dates: {
-      start: { day: "08", month: "Oct", year: "26" },
-      end: { day: "11", month: "Nov", year: "26" },
+      start: { day: "3", month: "Feb", year: "27" },
+      end: { day: "6", month: "Feb", year: "27" },
     },
     price: 30000,
     seatsAvailable: "10–15 travellers",
@@ -96,10 +96,10 @@ export const sriLankaDepartures: Departure[] = [
     note: "BOOK EARLY",
   },
   {
-    id: "sl-slot-4",
+    id: "sl-feb-2027-2",
     dates: {
-      start: { day: "08", month: "Oct", year: "26" },
-      end: { day: "11", month: "Nov", year: "26" },
+      start: { day: "18", month: "Feb", year: "27" },
+      end: { day: "21", month: "Feb", year: "27" },
     },
     price: 30000,
     seatsAvailable: "10–15 travellers",
@@ -109,10 +109,10 @@ export const sriLankaDepartures: Departure[] = [
     note: "GOOD WEATHER",
   },
   {
-    id: "sl-slot-5",
+    id: "sl-mar-2027-1",
     dates: {
-      start: { day: "08", month: "Oct", year: "26" },
-      end: { day: "11", month: "Nov", year: "26" },
+      start: { day: "4", month: "Mar", year: "27" },
+      end: { day: "7", month: "Mar", year: "27" },
     },
     price: 30000,
     seatsAvailable: "10–15 travellers",
@@ -122,10 +122,10 @@ export const sriLankaDepartures: Departure[] = [
     note: "GOOD WEATHER",
   },
   {
-    id: "sl-slot-6",
+    id: "sl-mar-2027-2",
     dates: {
-      start: { day: "08", month: "Oct", year: "26" },
-      end: { day: "11", month: "Nov", year: "26" },
+      start: { day: "11", month: "Mar", year: "27" },
+      end: { day: "14", month: "Mar", year: "27" },
     },
     price: 30000,
     seatsAvailable: "10–15 travellers",
@@ -232,7 +232,7 @@ export const sriLankaHeroSectionData: ExperienceHeroSectionData = {
     {
       icon: "/destinations/seaside-view.svg",
       title: "4-star & above stay",
-      detail: "Sea-facing in Bentota",
+      detail: "Close to the beach in Bentota",
     },
     {
       icon: "/destinations/food.svg",
@@ -241,8 +241,8 @@ export const sriLankaHeroSectionData: ExperienceHeroSectionData = {
     },
     {
       icon: "/destinations/tickets.svg",
-      title: "Entry tickets & Local guides",
-      detail: "Sightseeings where applicable",
+      title: "Entry tickets & guides",
+      detail: "At key attractions",
     },
     {
       icon: "/destinations/car.svg",
@@ -263,16 +263,16 @@ export const sriLankaHeroSectionData: ExperienceHeroSectionData = {
 
 export const sriLankaMoments = [
   {
-    id: "kandyan-dance",
-    title: "Kandyan Cultural Dance.",
-    line: "A comprehensive showcase of Sri Lankan culture full of immersive visuals, music and dance.",
-    alt: "Kandyan cultural dance performance",
-  },
-  {
     id: "pinnawala",
     title: "Pinnawala Elephant Orphanage.",
     line: "Fun and frolic with friendly, captive Elephants and their calves.",
     alt: "Elephants at Pinnawala Elephant Orphanage",
+  },
+  {
+    id: "kandyan-dance",
+    title: "Kandyan Cultural Dance.",
+    line: "A comprehensive showcase of Sri Lankan culture full of immersive visuals, music and dance.",
+    alt: "Kandyan cultural dance performance",
   },
   {
     id: "hanuman-footprint",
@@ -301,8 +301,8 @@ export const sriLankaMoments = [
 ] as const;
 
 const momentImages: Record<(typeof sriLankaMoments)[number]["id"], StaticImageData> = {
-  "kandyan-dance": moments1,
-  pinnawala: moments2,
+  pinnawala: moments1,
+  "kandyan-dance": moments2,
   "hanuman-footprint": moments3,
   "water-sports": moments4,
   "madu-ganga": moments5,
@@ -330,25 +330,25 @@ export const sriLankaDays = [
     place: "Colombo to Kandy: The Heartland of Sri Lanka",
     desc: "",
     para1:
-      "Arrive at Colombo Airport and take a drive through the Sri Lankan countryside to reach Kandy. Check in at a premium hotel, enjoy lunch and take some time to rest. (3–3.5 hrs)\nBegin sightseeing in Kandy.",
+      "Arrive at Colombo Airport and take a drive through the Sri Lankan countryside to reach Kandy. Check in at a premium hotel, enjoy lunch and take some time to rest (3–3.5 hrs). Begin sightseeing in Kandy.",
     activities1: [
       {
-        loc: "Temple of Sacred Tooth Relic",
-        desc: "Also called Sri Dalada Maligawa, this Buddhist temple is part of the Sacred City of Kandy, a UNESCO World Heritage site. (1.5–2 hrs)",
+        loc: "Temple of Sacred Tooth Relic(1.5–2 hrs)",
+        desc: "Also called Sri Dalada Maligawa, this Buddhist temple is part of the Sacred City of Kandy, a UNESCO World Heritage site.",
       },
       {
-        loc: "Kandyan Dance Show",
-        desc: "An evening cultural performance showcasing Sri Lanka's traditional dance, music and performing arts from the central areas around Kandy. (1 hr)",
+        loc: "Kandyan Dance Show(1 hr)",
+        desc: "An evening cultural performance showcasing Sri Lanka's traditional dance, music and performing arts from the central areas around Kandy.",
       },
     ],
     para2:
-      "Use any extra time available to explore the local scene.\nDinner and an overnight stay in Kandy hotel.",
+      "Use any extra time available to explore the local scene. Dinner and an overnight stay in Kandy hotel.",
     activities2: [],
     summary: "",
   },
   {
     day: 2,
-    place: "Kandy's Natural Wonders & Gentle Giants",
+    place: "Kandy: Royal Garden & Gentle Giants",
     desc: "",
     para1:
       "Begin the day with an early breakfast followed by a visit to one of the city's most beautiful green spaces.",
@@ -374,7 +374,7 @@ export const sriLankaDays = [
   },
   {
     day: 3,
-    place: "Through Waterfalls, Tea Estates & the Ramayana Trail",
+    place: "Nuwara Eliya: Through Waterfalls, Tea Estates & the Ramayana Trail",
     desc: "",
     para1: (
       <>
@@ -409,11 +409,11 @@ export const sriLankaDays = [
       },
     ],
     summary:
-      "Return to the hotel. Explore the streets and markets of Nuwara Eliya.\nEnjoy dinner, before turning in for the night.",
+      "Return to the hotel. Explore the streets and markets of Nuwara Eliya. Enjoy dinner, before turning in for the night.",
   },
   {
     day: 4,
-    place: "Beach Time & Water Sports",
+    place: "Bentota: Beach Time & Water Sports",
     desc: "",
     para1:
       "Move to the southern coastline of Sri Lanka. Today is the longest day of travel, taking us along a beautiful road to Bentota, a famous beach-resort city. (5.5–6 hrs)",
@@ -421,11 +421,11 @@ export const sriLankaDays = [
     para2: "",
     activities2: [],
     summary:
-      "The rest of the day is set aside for rest and light activities.\nHop into optional Water Sports like Kayaking/Scuba Diving or take walks along the beach.\nHave dinner and call it a day.",
+      "The rest of the day is set aside for rest and light activities. Hop into optional Water Sports like Kayaking/Scuba Diving or take walks along the beach. Have dinner and call it a day.",
   },
   {
     day: 5,
-    place: "Mangroves, Turtles & the Historic Shores of Galle",
+    place: "Bentota: Mangroves, Turtles & the Historic Shores of Galle",
     desc: "",
     para1: "Explore the region's waterways and historic coastal heritage.",
     activities1: [
@@ -498,14 +498,13 @@ const includedByDay: Record<number, readonly IncludedRow[]> = {
     ["flight", "Flight", ""],
     ["host", "Dedicated host", ""],
     ["transfers", "Transfers", ""],
-    ["tickets", "Entry tickets", ""],
-    ["host", "Local guide", ""],
+    ["tickets", "Guide & entry tickets", ""],
     ["meals", "", "Lunch and Dinner"],
   ],
   2: [
     ["host", "Dedicated host", ""],
     ["transfers", "Transfers", ""],
-    ["tickets", "Entry tickets", ""],
+    ["tickets", "Guide & entry tickets", ""],
     ["meals", "", "Breakfast · Lunch · Dinner"],
   ],
   3: [
@@ -597,17 +596,17 @@ export const sriLankaIncluded = [
   {
     id: "transfers",
     icon: "car" as const,
-    text: "Door-to-door transfers in private AC vehicles, including home ↔ airport transfers",
+    text: "Door-to-door transfers in private AC vehicles",
   },
   {
     id: "ticket",
     icon: "ticket" as const,
-    text: "Entry tickets for all the sightseeing wherever required",
+    text: "Entry tickets & local guides at key sites like Tooth Relic temple, Seetha Amman temple & Galle Fort",
   },
   {
     id: "guides",
     icon: "person" as const,
-    text: "Local guide at key sites like Sacred Tooth Relic temple, Seetha Amman Kovil temple & Galle Fort",
+    text: "Sri Lanka visa application & processing by Sairr (subject to approval by authorities)",
   },
   {
     id: "coordinator",
@@ -724,52 +723,70 @@ export const sriLankaFaqs: Faq[] = [
   {
     question: "What's included in the trip?",
     answer:
-      "Return flights from your origin city (if you choose flights inclusive bookings), 4-star & above stays at all overnight locations along with sea-facing accommodation in Bentota, local guides and entry tickets at Temples and for all sightseeing, all meals at hotels or carefully curated restaurants, and door-to-door transfers in private AC vehicles.\nNot included: personal shopping, temple offerings, room service, liquor, the mini-bar, water activities & madu ganga safari",
+      "Return flights from your origin city (for flight-inclusive bookings only), 4-star & above stays at all overnight locations, including a resort-style stay near the beach in Bentota, local guides and entry tickets at key sightseeing attractions, all meals at hotels or carefully curated restaurants, and door-to-door transfers in private AC vehicles. Sri Lanka visa application and processing by Sairr (subject to approval), along with a dedicated Sairr host throughout the journey.\n\nNot included: Personal shopping, temple offerings, tips, room service, liquor, the mini-bar, water activities and Madu Ganga Safari.",
   },
   {
-    question: "What's the pace of the trip like?",
-    answer:
-      "Unhurried, by design. This is a trip built for the way you travel after 50, not a race through a checklist. We keep it to a comfortable pace with rest built into every day, so there's always time to enjoy where you are, not just get through it.",
-  },
-  {
-    question: "What's the sightseeing experience like?",
-    answer:
-      "We don't believe sightseeing should mean arriving, taking a photo, and moving on. From the Temple of the Sacred Tooth Relic and Seetha Amman Kovil to Galle Fort and the Bluefield Tea Factory, key stops are guided with local experts sharing the stories, history and significance behind each place.",
+    question: "What's the pace and sightseeing experience like?",
+    answer: (
+      <div className="space-y-3">
+        <p>
+          Unhurried, by design. We keep the itinerary to no more than three
+          activities a day, giving you time to enjoy each place without feeling
+          rushed.
+        </p>
+        <p>
+          <strong>Kandy:</strong> Temple of the Sacred Tooth Relic, Royal
+          Botanical Gardens and a traditional Kandyan dance performance.
+        </p>
+        <p>
+          <strong>Nuwara Eliya:</strong> Bluefield Tea Factory, Seetha Amman
+          Kovil and Ramboda Waterfall.
+        </p>
+        <p>
+          <strong>Bentota:</strong> Madu Ganga boat safari, sea turtle
+          conservation centre and Galle Fort.
+        </p>
+        <p>
+          Knowledgeable local guides at key attractions bring the stories and
+          history of Sri Lanka to life.
+        </p>
+      </div>
+    ),
   },
   {
     question: "What kind of stay can I expect in Sri Lanka?",
     answer:
-      "All our stays in Kandy, Nuwara Eliya and Bentota are at 4-star & above properties, vetted by our on-ground team for food, service, room quality, location and overall experience. In Bentota, you stay at a sea-facing beach resort so you can enjoy the ocean even when you're back at the hotel.",
+      "All our overnight stays in Sri Lanka are at 4-star & above properties. We thoughtfully curate 4–5 properties in each city, all vetted by our on-ground team for their food, service, room quality, location and overall experience. In Bentota, most of our stays are close to beach, so you can enjoy the coast even when you're back at the hotel.\nWe book your stay based on availability around your travel dates, but whichever property you stay at, the standard remains the same.",
   },
   {
     question: "Is the Sri Lanka trip only for travellers over 50?",
     answer:
-      "Sri Lanka group trips are designed for travellers over 50: people at a similar stage of life, moving at a similar pace. We also run private trips where a family or a group of friends, across ages, can travel together with the same standard of planning and care.",
+      "Sri Lanka group trips are designed for travellers over 50: people at a similar stage of life, moving at a similar pace. But we also run private trips, where a family or a group of friends, across ages, can travel together with the same standard of planning and care.",
   },
   {
     question: "What's the group size for the Sri Lanka trip?",
     answer:
-      "Our scheduled Sri Lanka trips for travellers over 50 typically have 10–15 people. We keep our groups small enough to feel personal, without becoming a large tour group.\nFor private Sri Lanka trips, we typically recommend 10 or more travellers to deliver the same standard of experience and service. Smaller groups are welcome too — just get in touch and we'll work out what's best for you.",
+      "Our scheduled Sri Lanka trips typically have 10–15 people. We keep our groups small enough to feel personal, without becoming a large tour group.\nFor private Sri Lanka trips, we typically recommend 10 or more travellers to deliver the same standard of experience and service. Smaller groups are welcome too. The experience doesn't change. Just get in touch and we'll work out what's best for you.",
   },
   {
     question: "Does Sairr only offer group Sri Lanka trips?",
     answer:
-      "No. Our group Sri Lanka trips run on scheduled dates and durations for travellers over 50, with itineraries designed around what works best for them.\nWe also do private Sri Lanka trips, where a family or a group of friends, across ages, can travel together on dates and for as long as suits them.",
+      "No. Our fixed group departures run on scheduled dates and durations, with itineraries designed around what works best.\nWe also do private Sri Lanka trips, where a family or a group of friends, across ages, can travel together on dates of their choosing for as long as suits them.",
   },
   {
     question: "Can I travel solo to Sri Lanka with Sairr?",
     answer:
-      "Yes. You join as an individual, alongside others at a similar stage of life, all discovering a new place together. A Sairr host is with the group the whole way, coordinating the trip, so you're never really on your own.",
+      "Yes. You'll have plenty of company along the way. You join as an individual, alongside others at a similar stage of life, all discovering a new place together. The people you meet can become just as much a part of the experience as the places you see. A Sairr host is with the group the whole way, coordinating the trip, so you're never really on your own, even though you started that way.",
   },
   {
     question: "Can I customize the Sri Lanka trip?",
     answer:
-      "Yes, if you're travelling privately with friends or family. We can tailor the trip around your dates, interests and preferred duration, while keeping the same standard of planning and care.\nOur group trips to Sri Lanka aren't individually tailored; they're thoughtfully designed around the right pace and experiences for travellers over 50.",
+      "Yes, if you're travelling privately with friends or family. We can tailor the trip around your dates, interests and preferred duration, while keeping the same standard of planning and care.\nWe usually recommend adding a few days to one of our existing itineraries rather than cutting it down, because they're built around the places and experiences we believe are worth doing when you're there. But tailored doesn't mean we'll say yes to everything, if we don't think something adds real value, we'll tell you.\nOur fixed group departures to Sri Lanka aren't individually tailored; they're thoughtfully designed around the right pace and experiences for travellers.",
   },
   {
     question: "What happens after I submit the form?",
     answer:
-      "One of our travel experts will personally reach out to you, to confirm availability, answer your questions, and help you plan the next steps.",
+      "A travel expert from the Sairr team will personally reach out, to confirm availability, answer your questions, and help you plan the next steps.",
   },
   {
     question: "What is the payment & cancellation policy?",
@@ -812,6 +829,11 @@ export const sriLankaFaqs: Faq[] = [
           </li>
           <li>7 days or less before departure: The trip cost is non-refundable.</li>
         </ul>
+        <p>
+          Please note: If a departure doesn&apos;t meet the minimum group size
+          and can&apos;t be confirmed, you won&apos;t be charged anything, and
+          you&apos;re welcome to choose another departure for the same trip.
+        </p>
       </div>
     ),
   },

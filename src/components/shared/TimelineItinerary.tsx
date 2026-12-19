@@ -116,8 +116,8 @@ function DayHeader({
         Day {day}
       </p>
       <h3 className="mt-1 font-heading text-xl sm:text-2xl" style={{ color: "#0E5E6F" }}>
-        <span className="font-semibold">{location}: </span>
-        <span className="font-normal">{desc}</span>
+        <span className="font-semibold">{desc ? `${location}: ` : location}</span>
+        {desc ? <span className="font-normal">{desc}</span> : null}
       </h3>
     </div>
   );
