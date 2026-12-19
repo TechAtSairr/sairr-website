@@ -13,6 +13,10 @@ import type { TravelDestination } from "@/lib/validations/contact";
 import puri from "@/public/homepage/journey-puri-1-2.png";
 import puri2 from "@/public/homepage/journey-puri-2.webp";
 import puri3 from "@/public/homepage/journey-puri-3.webp";
+import sriLanka1 from "@/public/sri-lanka/srilanka-journey-1.webp";
+import sriLanka2 from "@/public/sri-lanka/srilanka-journey-2.webp";
+import sriLanka3 from "@/public/sri-lanka/srilanka-journey-3.webp";
+import sriLanka4 from "@/public/sri-lanka/srilanka-journey-4.webp";
 import rameshwaram from "@/public/homepage/journey-rameshwaram.webp";
 import andaman from "@/public/homepage/journey-andaman.webp";
 import bali from "@/public/homepage/journey-bali.webp";
@@ -33,6 +37,18 @@ const journeys: Journey[] = [
     destination: "Puri & Bhubaneswar",
     perks: ["VIP darshan", "Beach-facing stay", "Dedicated host"],
     href: "/destinations/puri",
+  },
+  {
+    slug: "sri-lanka",
+    title: "Sri Lanka",
+    category: "International",
+    description: "Tea country, misty hills, and the warmth of tropical shores",
+    image: sriLanka1,
+    images: [sriLanka1, sriLanka2, sriLanka3, sriLanka4],
+    status: "booking-open",
+    destination: "Sri Lanka",
+    perks: ["Tea trails", "Scenic highlands", "Coastal escapes"],
+    href: "/destinations/sri-lanka",
   },
   {
     slug: "rameshwaram",
