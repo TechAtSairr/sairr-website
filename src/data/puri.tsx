@@ -253,6 +253,7 @@ export const puriCopy = {
 
 export const puriHeroSectionData: ExperienceHeroSectionData = {
   heading: "Jagannath Puri & Bhubaneswar",
+  stays: ["1N Bhubaneswar", "2N Puri"],
   summaryTitle: "Bhubaneswar & Puri",
   duration: "4 days · 3 nights",
   groupSize: "10–15 travellers",
