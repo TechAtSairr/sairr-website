@@ -43,9 +43,9 @@ export type DestinationPageContent = {
     excluded: IncludedExcludedItem[];
   };
   dates: PuriDatesProps;
-  words: PuriWordsProps;
+  words?: PuriWordsProps;
   faqs: PuriFaqsProps;
-  gallery: {
+  gallery?: {
     heading: string;
     para: string;
     images: GalleryImage[];

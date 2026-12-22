@@ -20,6 +20,7 @@ export type HeroHighlight = {
 
 export type ExperienceHeroSectionData = {
   heading: string;
+  stays?: string[];
   summaryTitle: string;
   duration: string;
   groupSize: string;
@@ -82,7 +83,22 @@ export function PuriHero({ sectionData, className }: PuriHeroProps) {
           />
         </div>
 
-        <ul className="mt-3 flex flex-col gap-2 text-sm text-charcoal sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-2">
+        {sectionData.stays && sectionData.stays.length > 0 ? (
+          <p className="-mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 font-sans text-[13px] font-semibold text-[#0E5E6F] sm:text-[15px]">
+            {sectionData.stays.map((stay, idx) => (
+              <span key={stay} className="inline-flex items-center gap-2">
+                {idx > 0 ? (
+                  <span className="text-[#EC575E]" aria-hidden>
+                    •
+                  </span>
+                ) : null}
+                <span>{stay}</span>
+              </span>
+            ))}
+          </p>
+        ) : null}
+
+        <ul className={cn("flex flex-col gap-2 text-sm text-charcoal sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-5 sm:gap-y-2", sectionData.stays && sectionData.stays.length > 0 ? "mt-5" : "mt-3")}>
           {sectionData.facts.map((fact) => (
             <li key={fact.label} className="flex items-center gap-2">
               <Image

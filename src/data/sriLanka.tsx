@@ -185,6 +185,7 @@ export const sriLankaCopy = {
 
 export const sriLankaHeroSectionData: ExperienceHeroSectionData = {
   heading: "Sri Lanka",
+  stays: ["2N Kandy", "1N Nuwara Eliya", "2N Bentota"],
   summaryTitle: "Sri Lanka",
   duration: "6 days · 5 nights",
   groupSize: "10–15 travellers",
@@ -692,7 +693,7 @@ const upcomingDeparture = sriLankaDepartures.find((d) => d.status === "upcoming"
 export const sriLankaDatesSectionData: PuriDatesProps = {
   id: "dates",
   heading: "Choose Your Dates",
-  cardsData: liveCards,
+  cardsData: [],
   upcomingBar: upcomingDeparture
     ? { label: formatDepartureRange(upcomingDeparture.dates) }
     : undefined,
@@ -875,12 +876,6 @@ export const sriLankaPage: DestinationPageContent = {
   itinerary: sriLankaItineraryData,
   included: sriLankaIncludedSectionData,
   dates: sriLankaDatesSectionData,
-  words: sriLankaWordsSectionData,
   faqs: sriLankaFaqsSectionData,
-  gallery: {
-    heading: "A few frames from the journey",
-    para: "",
-    images: puriGalleryImages,
-  },
   cta: sriLankaCtaSectionData,
 };

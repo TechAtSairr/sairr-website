@@ -122,7 +122,7 @@ export default async function LandingPage({ params }: Props) {
                 contactDestination={destination.notifyDestination}
                 ctaPage={`lp-${slug}`}
               />
-              <PuriWords flush {...destination.words} />
+              {destination.words ? <PuriWords flush {...destination.words} /> : null}
               <PuriIncluded flush {...destination.included} />
             </div>
 
@@ -133,14 +133,18 @@ export default async function LandingPage({ params }: Props) {
             </aside>
           </div>
         </div>
-        <div className="mt-6 sm:mt-10" />
-        <TripGallerySection
-          heading={destination.gallery.heading}
-          para={destination.gallery.para}
-          images={destination.gallery.images}
-          variant="destination"
-          showBird
-        />
+        {destination.gallery ? (
+          <>
+            <div className="mt-6 sm:mt-10" />
+            <TripGallerySection
+              heading={destination.gallery.heading}
+              para={destination.gallery.para}
+              images={destination.gallery.images}
+              variant="destination"
+              showBird
+            />
+          </>
+        ) : null}
         <PuriFaqs id="faqs" {...destination.faqs} />
         <PuriCta
           className="!bg-[#0E5E6F]"
