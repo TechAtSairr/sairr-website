@@ -293,30 +293,29 @@ export function DestinationBookingRail({
               );
             })}
           </ul>
+          <div className="mt-6 border-b border-[#EC575E] pb-5">
+            <div className="text-[16.8px] font-semibold text-[#0E5E6F]">
+              <span className="mr-4">Prefer a different date?</span>
+              <button
+                type="button"
+                onClick={() =>
+                  openContactForm({
+                    destination: notifyDestination,
+                    intent: "private-journey",
+                    ctaClass: railTalkCta,
+                  })
+                }
+                className={cn(
+                  railTalkCta,
+                  "mt-3 inline-flex h-10 items-center justify-center rounded bg-[#EC575E] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#D04A52]",
+                )}
+              >
+                Talk to us
+              </button>
+            </div>
+          </div>
         </div>
       ) : null}
-
-      <div className="border-b border-[#EC575E] pb-5 -mt-3">
-        <div className="text-[16.8px] font-semibold text-[#0E5E6F]">
-          <span className="mr-4">Prefer a different date?</span>
-          <button
-            type="button"
-            onClick={() =>
-              openContactForm({
-                destination: notifyDestination,
-                intent: "private-journey",
-                ctaClass: railTalkCta,
-              })
-            }
-            className={cn(
-              railTalkCta,
-              "mt-3 inline-flex h-10 items-center justify-center rounded bg-[#EC575E] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#D04A52]",
-            )}
-          >
-            Talk to us
-          </button>
-        </div>
-      </div>
 
       <button
         type="button"
